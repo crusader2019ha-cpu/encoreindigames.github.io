@@ -1,4 +1,5 @@
 # Rogue Atlas — Legal
 
-* [Terms of Service](./terms.md)
+* [Terms of Service](./Terms.md)
 * [Privacy Policy](./privacy.html)
+* [Support Policy](./support.html)
